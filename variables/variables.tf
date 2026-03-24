@@ -25,7 +25,7 @@ variable "ec2_tags" {
 variable "sg_name" {
     description = "Name of the security group."
     type        = string
-    default     = "tf_sg"
+    default     = "tf_sg_default"
 }
 variable "sg_description" {
   default = "Allow TLS inbound traffic and all outbound traffic"
